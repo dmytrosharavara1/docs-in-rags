@@ -1,0 +1,8 @@
+# raw datasets
+data/raw/
+
+# downloaded papers / references
+docs/maybe/
+
+# notebooks outputs, just in case
+*.ipynb_checkpoints
